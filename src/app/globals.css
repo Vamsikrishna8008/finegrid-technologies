@@ -1,0 +1,31 @@
+@import "tailwindcss";
+
+:root {
+  /* Brand & Accent (Finegrid Royal Blue -> Teal) */
+  --color-primary: #008b99;
+  --color-primary-hover: #006f7d;
+  --color-brand-blue: #0046a3;
+  --color-brand-accent: #00b4c6;
+
+  /* Surfaces & Overlays */
+  --color-hero-overlay: rgba(5, 16, 30, 0.52);
+  --color-bottom-bar: rgba(6, 15, 26, 0.88);
+  --color-border-subtle: rgba(255, 255, 255, 0.15);
+
+  /* Text */
+  --color-text-white: #ffffff;
+  --color-text-muted: #e2e8f0;
+}
+
+@theme inline {
+  --color-primary: var(--color-primary);
+  --color-primary-hover: var(--color-primary-hover);
+  --color-brand-blue: var(--color-brand-blue);
+  --color-brand-accent: var(--color-brand-accent);
+  --font-heading: var(--font-montserrat), sans-serif;
+  --font-sans: var(--font-inter), sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
